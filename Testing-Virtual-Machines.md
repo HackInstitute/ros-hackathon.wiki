@@ -14,7 +14,7 @@ MobileSim -m columbia.map -r amigo
 Open New Terminal Tab (Ctrl+SHIFT+T) and run ROSAria with MobileSim:  
 rossun rosaria RosAria _port:=localhost:8101
 
-Open New Terminal Tab (Ctrl+SHIFT+T) and try commands bellow:
+Open New Terminal Tab (Ctrl+SHIFT+T) and try commands bellow:  
 Subscribed Topics - cmd_vel (geometry_msgs/Twist)   
 receives new velocity commands. Desired velocities are set in ARIA; the robot will achieve and maintain these velocities, so cmd_vel commands are only needed to change velocity, not maintain them.
 
