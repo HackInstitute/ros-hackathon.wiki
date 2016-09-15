@@ -20,12 +20,13 @@ receives new velocity commands. Desired velocities are set in ARIA; the robot wi
 
 Excample:  
 go ahead:  
-rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[0.1, 0.0, 0.0]' '[0.0, 0.0, 0.0]'
+rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[0.1, 0.0, 0.0]' '[0.0, 0.0, 0.0]'  
 go backwards:  
-rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[-0.1, 0.0, 0.0]' '[0.0, 0.0, 0.0]'
+rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[-0.1, 0.0, 0.0]' '[0.0, 0.0, 0.0]'  
 turn on spot right:  
-rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[0.0, 0.0, 0.0]' '[0.0, 0.0, -0.1]'
+rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[0.0, 0.0, 0.0]' '[0.0, 0.0, -0.1]'  
 turn on spot left:  
-rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[0.0, 0.0, 0.0]' '[0.0, 0.0, 0.1]'
+rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[0.0, 0.0, 0.0]' '[0.0, 0.0, 0.1]'  
 turn left:  
-rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[0.1, 0.0, 0.0]' '[0.0, 0.0, 0.1]'
+rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[0.1, 0.0, 0.0]' '[0.0, 0.0, 0.1]'  
+ 
