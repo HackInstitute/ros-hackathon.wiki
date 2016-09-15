@@ -1,4 +1,9 @@
-Follow this tutorial to learn how to start ROS Environment:
+1. Test Drag n Drop feature:  
+Copy "test text document" from Linux (Home/Documents) to your host OS Desktop.
+
+2. Test Internet connection by opening website in Firefox.
+
+3. Follow this tutorial to learn how to start ROS Environment:
 
 Open Terminal and type:  
 cd ~/catkin_ws  
