@@ -12,11 +12,11 @@ Go to System Settings, then Software&Updates. Setup your computer to accept soft
 sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 0xB01FA116
 
 4. Installation of ROS. Open terminal and follow instructions found below:  
-a) Make sure your Debian package index is up-to-date:  
+* Make sure your Debian package index is up-to-date:  
 sudo apt-get update  
-b) Desktop-full install:  
+* Desktop-full install:  
 sudo apt-get install ros-kinetic-desktop-full  
-c) Initialize rosdep:  
+* Initialize rosdep:  
 sudo rosdep init  
 rosdep update  
 d) Enviroment setup:  
