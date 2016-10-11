@@ -6,17 +6,17 @@ ROS Kinetic ONLY supports Wily (Ubuntu 15.10), Xenial (Ubuntu 16.04) and Jessie 
 Go to System Settings, then Software&Updates. Setup your computer to accept software from packages.ros.org.
 
 2. Setup your sources.list. Open terminal and follow instructions found below:  
-``sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'``
+'''sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list''''
 
 3. Set up your keys. Open terminal and follow instructions found below:  
 sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 0xB01FA116
 
 4. Installation of ROS. Open terminal and follow instructions found below:  
-* Make sure your Debian package index is up-to-date:  
+a) Make sure your Debian package index is up-to-date:  
 sudo apt-get update  
-* Desktop-full install:  
+b) Desktop-full install:  
 sudo apt-get install ros-kinetic-desktop-full  
-* Initialize rosdep:  
+c) Initialize rosdep:  
 sudo rosdep init  
 rosdep update  
 d) Enviroment setup:  
