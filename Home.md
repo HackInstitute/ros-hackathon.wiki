@@ -15,7 +15,7 @@ Please follow links bellow to find out more about ROS, Aria, AmigoBot and the wo
 
 [ARIA Examples](https://github.com/HackInstitute/ros-hackathon)
 
-[The Maze](https://github.com/HackInstitute/ros-hackathon/blob/master/Hackathon%20maze.pdf)
+[The Maze](https://github.com/HackInstitute/ros-hackathon/wiki/The-Maze)
 
 [AmigoBot](https://github.com/HackInstitute/ros-hackathon/wiki/AmigoBot)
 
