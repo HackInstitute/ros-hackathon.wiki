@@ -13,14 +13,14 @@ Go to System Settings, then Software&Updates. Setup your computer to accept soft
 
 4. Installation of ROS. Open terminal and follow instructions found below:  
 a) Make sure your Debian package index is up-to-date:  
-`sudo apt-get update  `
+`sudo apt-get update  `  
 b) Desktop-full install:  
 `sudo apt-get install ros-kinetic-desktop-full`  
 c) Initialize rosdep:  
 `sudo rosdep init  `
-`rosdep update  `
+`rosdep update  `  
 d) Enviroment setup:  
-`source /opt/ros/kinetic/setup.bash ` 
+`source /opt/ros/kinetic/setup.bash `   
 e) Getting rosinstall  
 `sudo apt-get install python-rosinstall`
 
