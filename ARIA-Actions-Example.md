@@ -4,6 +4,8 @@ Each action have parameters (left blank if not used or use default value) and pr
 If you have already installed ARIA or are using Hackathon VM you may find ARIA Manual in this location: /catkin_ws/src/rosaria/local/Aria/docs/index.html or /usr/local/Aria/docs/index.html
 
 Please check [wander.cpp ](https://github.com/HackInstitute/ros-hackathon/blob/master/wander.cpp) file for easy example how to use ARIA Actions.
+For more advanced usage of ARIA Actions please check [gotoActionExample](https://github.com/HackInstitute/ros-hackathon/blob/master/gotoActionExample.cpp) and [actionExample](https://github.com/HackInstitute/ros-hackathon/blob/master/actionExample.cpp).
+
 
 
 ## ArActionConstantVelocity
