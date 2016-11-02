@@ -37,12 +37,12 @@ b) Build the workspace:
 `cd ~/catkin_ws/  `
 `catkin_make  `
 c) Source new setup.*sh file:  
-`source devel/setup.bash  `
+`source devel/setup.bash  `  
 (optional) Enable source setup file automatically with:  
-`echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc ` 
+`echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc `  
 d) To make sure your workspace is properly overlayed by the setup script, make sure ROS_PACKAGE_PATH environment variable includes the directory you're in.  
 Type:  
-`echo $ROS_PACKAGE_PATH ` 
-It should return:  
+`echo $ROS_PACKAGE_PATH `  
+It should return:   
 `/home/youruser/catkin_ws/src:/opt/ros/kinetic/share:/opt/ros/kinetic/stacks`
 
