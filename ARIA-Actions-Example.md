@@ -1,6 +1,6 @@
 Here is example of simple ARIA Actions, to understand how it works with robot in ROS+Aria enviroment.
 
-# ArActionLimiterForwards  
+## ArActionLimiterForwards  
 
 Constructor & Destructor Documentation:  
 `ArActionLimiterForwards::ArActionLimiterForwards`  
@@ -28,4 +28,29 @@ Example in .cpp file:
 `//basic values 300,1100,400`  
 `//Numbers 90 and 95 are for priority of the actions (100 being the highest, 0 the lowest)`
 
+## ArActionStallRecover
 
+Constructor & Destructor Documentation:  
+`ArActionStallRecover::ArActionStallRecover`  
+       `( 	const char *  	name = "stall recover",`  
+		`double  	obstacleDistance = 225,`  
+		`int  	cyclesToMove = 50,`  
+		`double  	speed = 150,`  
+		`double  	degreesToTurn = 45,`  
+		`bool  	enabled = true `  
+	`) 	`  
+
+Constructor.  
+Parameters:  
+    `name	name of the action`  
+    `obstacleDistance	distance at which not to move because of obstacle. (mm)`  
+    `cyclesToMove	default number of cycles to move (# of cycles) (may be changed via ArConfig)`  
+    `speed	default speed at which to back up or go forward (mm/sec) (may be changed via ArConfig)`  
+    `degreesToTurn	default number of degrees to turn (deg) (may be changed vi ArConfig)`  
+    `enabled	default value of "enabled" state configuration parameter (may be changed via ArConfig)`   
+
+Example in .cpp file:    
+`// if we're stalled we want to back up and recover`  
+`wander->addAction(new ArActionStallRecover, 100);`   
+`//Number 100 is for priority of the actions (100 being the highest, 0 the lowest)`
+ 
