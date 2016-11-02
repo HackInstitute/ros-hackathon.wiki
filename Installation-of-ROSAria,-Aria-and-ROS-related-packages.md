@@ -65,7 +65,7 @@ d) Click on Load Map button,
 e) Navigate in MobileSim with Ctrl+LMB,  
 f)  Check options for Show Trials and Export in top list menu.  
 g) Run roscore in new Terminal tab:  
-roscore  
+`roscore  `
 e) Run RosAria (or any other program) in new Terminal tab:  
 rosrun rosaria RosAria _port:=localhost:8101  
 
