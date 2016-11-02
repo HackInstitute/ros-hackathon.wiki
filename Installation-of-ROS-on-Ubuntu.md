@@ -35,7 +35,7 @@ a) Creating catkin workspace:
 `catkin_init_workspace  `
 b) Build the workspace:  
 `cd ~/catkin_ws/  `
-`catkin_make  `
+`catkin_make  `  
 c) Source new setup.*sh file:  
 `source devel/setup.bash  `  
 (optional) Enable source setup file automatically with:  
