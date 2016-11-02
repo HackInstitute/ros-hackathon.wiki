@@ -19,7 +19,7 @@ http://robots.mobilerobots.com/wiki/Aria#Download_Aria
   `make clean`
   `make -j4`
 
-7. Build ROSAria: 
+7. Build ROSAria:  
 `cd ~/catkin_ws  `
 `catkin_make --force-cmake` 
 
