@@ -23,7 +23,7 @@ Open New Terminal Tab (Ctrl+SHIFT+T) and try commands bellow:
 `Subscribed Topics - cmd_vel (geometry_msgs/Twist)`   
 receives new velocity commands. Desired velocities are set in ARIA; the robot will achieve and maintain these velocities, so cmd_vel commands are only needed to change velocity, not maintain them.
 
-Excample:  
+Example:  
 go ahead:  
 `rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[0.1, 0.0, 0.0]' '[0.0, 0.0, 0.0]'`  
 go backwards:  
