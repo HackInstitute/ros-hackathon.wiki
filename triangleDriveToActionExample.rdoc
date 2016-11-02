@@ -1,6 +1,6 @@
-#include "Aria.h"
-int main(int argc, char **argv)
-{
+#include "Aria.h"  
+int main(int argc, char **argv)  
+{  
   Aria::init();
   ArRobot robot;
   ArArgumentParser parser(&argc, argv);
