@@ -4,7 +4,7 @@ ROSARIA provides a ROS interface for most Adept MobileRobots, MobileRobots Inc.,
 
 ## How to install ROSAria on Ubuntu?
 
-1. Make sure you already installed ROS on your PC.
+1. Make sure you already [installed ROS](https://github.com/HackInstitute/ros-hackathon/wiki/Installation-of-ROS-on-Ubuntu) on your PC.
 
 2. Make sure you have created Catkin Workspace.
 
