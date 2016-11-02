@@ -1,4 +1,4 @@
-# **How to install VirtuallBox for your host computer?**
+## How to install VirtuallBox for your host computer?
 
 1. Visit official VirualBox website (https://www.virtualbox.org/wiki/Downloads) and download:  
 VirtualBox 5.1.4 for your OS.  
