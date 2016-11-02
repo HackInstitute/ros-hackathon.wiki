@@ -1,6 +1,6 @@
 Welcome to the ros-hackathon wiki!
 
-Here ypu may find all information needed for ROS-Hackathon workshop.
+Here you may find all information needed for ROS-Hackathon workshop.
 Please follow links bellow to find out more about ROS, Aria, AmigoBot and the workshop.
 
 [AmigoBot](https://github.com/HackInstitute/ros-hackathon/wiki/AmigoBot)
