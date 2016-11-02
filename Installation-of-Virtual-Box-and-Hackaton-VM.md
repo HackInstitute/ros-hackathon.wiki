@@ -10,7 +10,8 @@ https://www.linux.com/learn/why-when-and-how-use-virtual-machine
 
 
 3. Download a copy of Hackaton Workshop Virtual Machine:  
-(link will be available later)
+https://www.dropbox.com/sh/w5w3uobjxbu9sb9/AACBjFOyFR3zuFXzigTjUETOa?dl=0
+The VM is working with MobileSim and will be updated.
 
 
 4. If you will need more help how to configure your VM check this discussion:  
