@@ -1,5 +1,8 @@
 Welcome to the ros-hackathon wiki!
 
+Here ypu may find all information needed for ROS-Hackathon workshop.
+Please follow links bellow to find out more about ROS, Aria, Amigobot and the workshop.
+
 [ROS installation on Ubuntu]( https://github.com/HackInstitute/ros-hackathon/wiki/Installation-of-ROS-on-Ubuntu)
 
 [Installation of ROSAria, Aria, and ROS-related packages](https://github.com/HackInstitute/ros-hackathon/wiki/Installation-of-ROSAria,-Aria-and-ROS-related-packages)
