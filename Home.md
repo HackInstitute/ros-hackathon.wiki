@@ -1,4 +1,4 @@
-Welcome to the ros-hackathon wiki!
+## Welcome to the ROS-hackathon wiki!
 
 Here you may find all information needed for ROS-Hackathon workshop.
 Please follow links bellow to find out more about ROS, Aria, AmigoBot and the workshop.
