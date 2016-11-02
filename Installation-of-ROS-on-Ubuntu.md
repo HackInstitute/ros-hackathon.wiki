@@ -32,7 +32,7 @@ a) Source new setup.*sh file:
 a) Creating catkin workspace:  
 `mkdir -p ~/catkin_ws/src  `
 `cd ~/catkin_ws/src  `
-`catkin_init_workspace  `
+`catkin_init_workspace  `  
 b) Build the workspace:  
 `cd ~/catkin_ws/  `
 `catkin_make  `  
