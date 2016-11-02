@@ -1,4 +1,7 @@
-How to install ROS Kinetic on Ubuntu?
+## What is ROS (Robot Operating System)?  
+ROS is an open-source, meta-operating system for your robot. It provides the services you would expect from an operating system, including hardware abstraction, low-level device control, implementation of commonly-used functionality, message-passing between processes, and package management. It also provides tools and libraries for obtaining, building, writing, and running code across multiple computers.
+
+## How to install ROS Kinetic on Ubuntu?
 
 ROS Kinetic ONLY supports Wily (Ubuntu 15.10), Xenial (Ubuntu 16.04) and Jessie (Debian 8) for debian packages. This tutorial covers installation for Xenial.
 
