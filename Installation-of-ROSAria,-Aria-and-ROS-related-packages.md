@@ -36,8 +36,9 @@ use your WiFi IP if you use wireless connetion.
 c) Start ROSAria node in new Terminal tab (Ctrl+Shift+T) with:  
 `rosrun rosaria RosAria`  
 d) Try basic ROSAria command:  
-`rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[0.1, 0.0, 0.0]' '[0.0, 0.0, 0.0]'`  
+`rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[0.1, 0.0, 0.0]' '[0.0, 0.0, 0.0]'` 
 
+10. To check more options with ROSAria please visit: http://wiki.ros.org/ROSARIA 
 
 ## **How to install other ROS related packages?**
 
