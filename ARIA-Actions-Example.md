@@ -40,8 +40,8 @@ Constructor & Destructor Documentation:
 		`bool  	enabled = true `  
 	`) 	`  
 
-Constructor.  
-Parameters:  
+`Constructor.`  
+`Parameters:`   
     `name	name of the action`  
     `obstacleDistance	distance at which not to move because of obstacle. (mm)`  
     `cyclesToMove	default number of cycles to move (# of cycles) (may be changed via ArConfig)`  
