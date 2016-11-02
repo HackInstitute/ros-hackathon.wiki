@@ -1,6 +1,6 @@
 Here is example of simple ARIA Actions, to understand how it works with robot in ROS+Aria enviroment.
 
-Each action have parameters (left blank if not used or use default value) and priority. You may find below information and examples about simple ARIA actions you can use in The Maze.
+Each action have parameters (left blank if not used or use default value) and priority. You may find below information and examples about simple ARIA actions you can use in The Maze. To find out more please check [ARIA Examples](https://github.com/HackInstitute/ros-hackathon) or [ARIA Manual](http://robots.mobilerobots.com/docs/api/ARIA/2.9.1/docs/index.html).
 
 ## ArActionLimiterForwards  
 
