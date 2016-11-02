@@ -1,4 +1,8 @@
-# **How to install ROSAria on Ubuntu?**
+## What is ROSAria?
+
+ROSARIA provides a ROS interface for most Adept MobileRobots, MobileRobots Inc., and ActivMedia mobile robot bases including Pioneer 2, Pioneer 3, AmigoBot, PeopleBot, PowerBot, PatrolBot, Seekur, Seekur Jr., Pioneer LX, and any other past, current or future robot base supported by Adept MobileRobot's open source ARIA library. Information from the robot base, and velocity and acceleration control, is implemented via a RosAria node, which publishes topics providing data recieved from the robot's embedded controller by ARIA, and sets desired velocity, acceleration and other commands in ARIA when new commands are received from command topics.
+
+## How to install ROSAria on Ubuntu?
 
 1. Make sure you already installed ROS on your PC.
 
