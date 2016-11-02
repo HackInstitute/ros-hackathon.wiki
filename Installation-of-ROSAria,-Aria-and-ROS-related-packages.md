@@ -29,7 +29,7 @@ http://robots.mobilerobots.com/wiki/Aria#Download_Aria
 9. Run the ROSAria node :  
 a) Source the catkin setup:   
 `cd ~/catkin_ws`
-`. devel/setup.bash`
+`. devel/setup.bash`  
 b) Export your IP adress by export  
 `ROS_IP=xx.x.xxx.xx`
 use your WiFi IP if you use wireless connetion.  
@@ -45,7 +45,7 @@ d) Try basic ROSAria command:
 a) Be sure to have already installed ROS and set up catkin workspace,  
 b) Install  arm-ros-config:  
 `cd ~/catkin_ws/src  `
-`git clone https://github.com/MobileRobots/amr-ros-config.git ` 
+`git clone https://github.com/MobileRobots/amr-ros-config.git `  
 b) Recompile catkin workspace and source files:  
 `cd ~/catkin_ws`
 `catkin_make`
@@ -65,7 +65,7 @@ d) Click on Load Map button,
 e) Navigate in MobileSim with Ctrl+LMB,  
 f)  Check options for Show Trials and Export in top list menu.  
 g) Run roscore in new Terminal tab:  
-`roscore  `
+`roscore  `  
 e) Run RosAria (or any other program) in new Terminal tab:  
 rosrun rosaria RosAria _port:=localhost:8101  
 
@@ -73,14 +73,14 @@ rosrun rosaria RosAria _port:=localhost:8101
 4. (optional) Install Demo Client (to learn basic ROSAria commands):  
 a) Be sure to have already installed ROS and set up catkin workspace,  
 b) Download ROSAria Client from repository:  
-`cd ~/catkin_ws`
-git clone https://github.com/pengtang/rosaria_client.git  
+`cd ~/catkin_ws  `
+`git clone https://github.com/pengtang/rosaria_client.git`  
 c) Install Demo Client:  
 `cd ~/catkin_ws `
-`catkin_make  `
-`source devel/setup.bash ` 
+`catkin_make  `  
+`source devel/setup.bash `   
 d) Run roscore in new Terminal tab:  
-`roscore  `
+`roscore  `  
 e) Run program with:  
 `roslaunch rosaria_client rosaria_client_launcher.launch  `
 
