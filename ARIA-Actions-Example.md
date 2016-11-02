@@ -1,5 +1,7 @@
 Here is example of simple ARIA Actions, to understand how it works with robot in ROS+Aria enviroment.
 
+Each action have parameters (left blank if not used or use default value) and priority. You may find below information and examples about simple ARIA actions you can use in The Maze.
+
 ## ArActionLimiterForwards  
 
 Constructor & Destructor Documentation:  
