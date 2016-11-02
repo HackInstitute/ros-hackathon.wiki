@@ -58,16 +58,16 @@ c) Install MobileSim with Software Install.
 
 3.  How to use MobileSim:  
 a) Open new new Terminal tab and run:  
-MobileSim  
+`MobileSim`  
 b) Load map, you may find it in ~/catkin_ws/src/rosaria/local/MobileSim,  
 c) Chose amigobot as your robot model,  
 d) Click on Load Map button,  
 e) Navigate in MobileSim with Ctrl+LMB,  
-f)  Check options for Show Trials and Export in top list menu.  
+f) Check options for Show Trials and Export in top list menu.  
 g) Run roscore in new Terminal tab:  
 `roscore  `  
 e) Run RosAria (or any other program) in new Terminal tab:  
-rosrun rosaria RosAria _port:=localhost:8101  
+`rosrun rosaria RosAria _port:=localhost:8101`  
 
 
 4. (optional) Install Demo Client (to learn basic ROSAria commands):  
