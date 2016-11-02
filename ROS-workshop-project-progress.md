@@ -29,21 +29,4 @@ What we have already prepared:
 	Actions parameters,
 	Simulation in MobileSim
 	Connection to real robot
-
-
-What questions do we have:
-
-1. Software license and installation: software available only with a full robot lisence
-	Mapper3 – full version is necessary to create maps based on scanned surroundings,
-	ARNL – navigation library with SONARNL and MOGS GPS to be able to create programs 	with implemented GPS navigation,
-	MobileEye – optional software for remote and mobile access to our robot.
-	Mobilerobots manuals and documentation.
-2. How much time (hours/days) do we have for workshop.
-3. Should we focus on ROS in general or ROSAria and Mobilerobotics tools. It’s a difference between more direct approach or using ROSAria Actions at higher level of programming.
-4. What sonars are connected to our robot?
-5. Do you want to prepare 
-6. So far we know that we should prepare workshop about:
-	Robot movements
-	GPS Navigation
-	Image processing
 	
