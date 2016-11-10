@@ -45,6 +45,18 @@ d) Try basic ROSAria command:
 10. To check more options with ROSAria please visit:  
 http://wiki.ros.org/ROSARIA 
 
+11. How to use ROSAria Examples:  
+Copy folder Aria from directory: usr/local  
+To directory: Home/catkin_ws/src/rosaria 
+ 
+In terminal window go to examples directory in catkin_ws:  
+Home/catkin_ws/src/rosaria/local/Aria/examples
+use command: make
+To launch example program use comands:
+cd ~/catkin_ws 
+rosrun rosaria example_program_name
+
+
 ## **How to install other ROS related packages?**
 
 1. Install arm-ros-config (urdf, launch files for MobileRobots):  
