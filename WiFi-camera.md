@@ -5,9 +5,12 @@ It's WiFi IP camera with option to send images to FTP server.
 
 Camera have special DC cable to connect to AmigoBot accessory power port (AUX Serial).
 
-Camera will be connected to WiFi:  
+Camera will be connected to WiFi network:  
 SSID: AmigoBosch  
 Key: All those fancy little robots!  
+WPA2-PSK  
+gateway: 10.0.126.1  
+netmask: 255.255.255.0  
 
 To access camera directly you can use it's IP in web browser.  
 IP adress will be written in camera box.  
